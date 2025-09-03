@@ -1,0 +1,271 @@
+/* General Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f6f8;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Container */
+div {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Header */
+h1 {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #202123;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+h2 {
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: #343541;
+  margin: 20px 0 10px;
+}
+
+h3 {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: #10a37f;
+  margin: 10px 0 5px;
+}
+
+/* Login/Signup Form */
+form {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+input[type="email"],
+input[type="password"],
+input[type="file"],
+select {
+  padding: 10px;
+  font-size: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+input[type="email"]:focus,
+input[type="password"]:focus,
+input[type="file"]:focus,
+select:focus {
+  border-color: #10a37f;
+}
+
+button {
+  padding: 10px;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #fff;
+  background-color: #10a37f;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+button:hover:not(:disabled) {
+  background-color: #0d8c6b;
+}
+
+button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.toggle-auth {
+  background: none;
+  color: #10a37f;
+  border: none;
+  font-size: 0.9rem;
+  cursor: pointer;
+  text-align: center;
+}
+
+.toggle-auth:hover {
+  text-decoration: underline;
+}
+
+/* Error Message */
+.error {
+  color: #d32f2f;
+  font-size: 0.9rem;
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* Main Layout */
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.logout-btn {
+  background-color: #d32f2f;
+}
+
+.logout-btn:hover {
+  background-color: #b71c1c;
+}
+
+/* Form in Main */
+.main-form {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+}
+
+/* Lists */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+/* Topics */
+.topics-list li {
+  font-size: 1rem;
+  color: #444;
+}
+
+/* Video Links */
+.video-links {
+  margin-bottom: 20px;
+}
+
+.video-links a {
+  color: #10a37f;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color 0.2s ease;
+}
+
+.video-links a:hover {
+  color: #0d8c6b;
+  text-decoration: underline;
+}
+
+/* Search History */
+.history-item {
+  background: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  margin-bottom: 15px;
+}
+
+.history-item p {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.history-item strong {
+  color: #343541;
+}
+
+.history-item a {
+  color: #10a37f;
+  margin-right: 10px;
+  text-decoration: none;
+}
+
+.history-item a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  div {
+    padding: 15px;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  h2 {
+    font-size: 1.25rem;
+  }
+
+  form {
+    padding: 15px;
+  }
+
+  .header-container {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+/* ChatGPT-like Dark Mode (Optional) */
+@media (prefers-color-scheme: dark) {
+  body {
+    background-color: #343541;
+    color: #d1d5db;
+  }
+
+  form,
+  .main-form,
+  .history-item {
+    background: #40414f;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+  }
+
+  h1,
+  h2,
+  h3 {
+    color: #fff;
+  }
+
+  input[type="email"],
+  input[type="password"],
+  input[type="file"],
+  select {
+    background: #4a4b5e;
+    border-color: #555;
+    color: #d1d5db;
+  }
+
+  .topics-list li,
+  .history-item p {
+    color: #d1d5db;
+  }
+
+  .history-item strong {
+    color: #fff;
+  }
+
+  li {
+    border-bottom: 1px solid #555;
+  }
+}
